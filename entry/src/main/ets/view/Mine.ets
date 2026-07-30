@@ -8,9 +8,7 @@ import {Prompt} from "ets/utils/Base"
 @ComponentV2
 struct Mine {
   @Local Functions: Functions[] = [
-    { icon: $r('app.media.record'), title: '我的打卡', onclick: () => {
-      this.getUIContext().getRouter().pushUrl({ url: 'view/MyRecord' })
-    }},
+    { icon: $r('app.media.record'), title: '我的打卡', onclick: () => {this.getUIContext().getRouter().pushUrl({ url: 'view/Circles' })}},
     { icon: $r('app.media.update'), title: '检查更新', onclick: () => {Prompt(this.getUIContext(),'当前已是最新版本')} },
     { icon: $r('app.media.about'), title: '关于', onclick: () => {Prompt(this.getUIContext(),'功能待开发')} }
   ]

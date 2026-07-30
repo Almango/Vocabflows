@@ -91,6 +91,7 @@ struct Circles {
 
                     Text(item.like_count.toString()).fontSize(16)
                   }.onClick(() => {
+                    console.log(JSON.stringify(item))
                     const data = OperateZan(item.id)
                     this.Refresh()
                   })
