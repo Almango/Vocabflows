@@ -1,0 +1,692 @@
+[
+  {
+    "word": "abandon",
+    "phonetic": "əˈbændən",
+    "sentence": "The captain ordered the crew to abandon the sinking ship",
+    "options": ["放弃", "坚持", "追求", "保留"]
+  },
+  {
+    "word": "ability",
+    "phonetic": "əˈbɪləti",
+    "sentence": "She has the ability to solve complex math problems",
+    "options": ["能力", "弱点", "障碍", "限制"]
+  },
+  {
+    "word": "absence",
+    "phonetic": "ˈæbsəns",
+    "sentence": "His absence from class was noticed by the teacher",
+    "options": ["缺席", "出席", "参与", "到来"]
+  },
+  {
+    "word": "absolute",
+    "phonetic": "ˈæbsəluːt",
+    "sentence": "The king had absolute power over his kingdom",
+    "options": ["绝对的", "相对的", "有限的", "部分的"]
+  },
+  {
+    "word": "academic",
+    "phonetic": "ˌækəˈdemɪk",
+    "sentence": "She received an academic scholarship to study at Harvard",
+    "options": ["学术的", "运动的", "艺术的", "商业的"]
+  },
+  {
+    "word": "accept",
+    "phonetic": "əkˈsept",
+    "sentence": "I accept your apology and forgive you",
+    "options": ["接受", "拒绝", "否认", "排斥"]
+  },
+  {
+    "word": "access",
+    "phonetic": "ˈækses",
+    "sentence": "Students have access to the library after school",
+    "options": ["通道", "障碍", "封闭", "隔绝"]
+  },
+  {
+    "word": "accident",
+    "phonetic": "ˈæksɪdənt",
+    "sentence": "There was a car accident on the highway this morning",
+    "options": ["事故", "计划", "安排", "意图"]
+  },
+  {
+    "word": "accompany",
+    "phonetic": "əˈkʌmpəni",
+    "sentence": "The pianist will accompany the singer at the concert",
+    "options": ["陪伴", "离开", "抛弃", "忽视"]
+  },
+  {
+    "word": "accomplish",
+    "phonetic": "əˈkʌmplɪʃ",
+    "sentence": "She worked hard to accomplish her goals",
+    "options": ["完成", "放弃", "失败", "拖延"]
+  },
+  {
+    "word": "according",
+    "phonetic": "əˈkɔːrdɪŋ",
+    "sentence": "According to the weather forecast, it will rain tomorrow",
+    "options": ["根据", "违背", "无视", "超越"]
+  },
+  {
+    "word": "account",
+    "phonetic": "əˈkaʊnt",
+    "sentence": "Please give me a full account of what happened",
+    "options": ["描述", "隐瞒", "忽略", "掩饰"]
+  },
+  {
+    "word": "accurate",
+    "phonetic": "ˈækjərət",
+    "sentence": "The weather report was accurate and it did rain",
+    "options": ["精确的", "错误的", "模糊的", "粗略的"]
+  },
+  {
+    "word": "accuse",
+    "phonetic": "əˈkjuːz",
+    "sentence": "The police accused him of stealing the money",
+    "options": ["指控", "辩护", "证明", "赦免"]
+  },
+  {
+    "word": "achieve",
+    "phonetic": "əˈtʃiːv",
+    "sentence": "With hard work, you can achieve anything you want",
+    "options": ["实现", "失败", "放弃", "破坏"]
+  },
+  {
+    "word": "acquire",
+    "phonetic": "əˈkwaɪər",
+    "sentence": "He managed to acquire a rare collection of stamps",
+    "options": ["获得", "失去", "放弃", "赠送"]
+  },
+  {
+    "word": "active",
+    "phonetic": "ˈæktɪv",
+    "sentence": "She leads an active lifestyle and exercises every day",
+    "options": ["活跃的", "懒惰的", "被动的", "静止的"]
+  },
+  {
+    "word": "actual",
+    "phonetic": "ˈæktʃuəl",
+    "sentence": "The actual cost was much higher than we expected",
+    "options": ["实际的", "虚假的", "想象的", "理论的"]
+  },
+  {
+    "word": "adapt",
+    "phonetic": "əˈdæpt",
+    "sentence": "Animals must adapt to survive in changing environments",
+    "options": ["适应", "抗拒", "拒绝", "逃避"]
+  },
+  {
+    "word": "addition",
+    "phonetic": "əˈdɪʃn",
+    "sentence": "In addition to English, she speaks French and German",
+    "options": ["增加", "减少", "删除", "扣除"]
+  },
+  {
+    "word": "adequate",
+    "phonetic": "ˈædɪkwət",
+    "sentence": "The food supply is adequate for the entire team",
+    "options": ["充足的", "不足的", "匮乏的", "短缺的"]
+  },
+  {
+    "word": "adjust",
+    "phonetic": "əˈdʒʌst",
+    "sentence": "You need to adjust your watch to the local time",
+    "options": ["调整", "固定", "保持", "维持"]
+  },
+  {
+    "word": "admire",
+    "phonetic": "ədˈmaɪər",
+    "sentence": "I really admire her courage and determination",
+    "options": ["钦佩", "鄙视", "嘲笑", "厌恶"]
+  },
+  {
+    "word": "admit",
+    "phonetic": "ədˈmɪt",
+    "sentence": "He had to admit that he made a mistake",
+    "options": ["承认", "否认", "隐瞒", "掩饰"]
+  },
+  {
+    "word": "adopt",
+    "phonetic": "əˈdɒpt",
+    "sentence": "The couple decided to adopt a child from overseas",
+    "options": ["收养", "抛弃", "拒绝", "遣返"]
+  },
+  {
+    "word": "advance",
+    "phonetic": "ədˈvæns",
+    "sentence": "Medical science has made great advances in recent years",
+    "options": ["进步", "退步", "停滞", "衰退"]
+  },
+  {
+    "word": "advantage",
+    "phonetic": "ədˈvæntɪdʒ",
+    "sentence": "Her experience gives her an advantage over other candidates",
+    "options": ["优势", "劣势", "缺陷", "弱点"]
+  },
+  {
+    "word": "adventure",
+    "phonetic": "ədˈventʃər",
+    "sentence": "They went on an adventure in the Amazon rainforest",
+    "options": ["冒险", "安逸", "常规", "平淡"]
+  },
+  {
+    "word": "advertise",
+    "phonetic": "ˈædvərtaɪz",
+    "sentence": "The company will advertise the new product on television",
+    "options": ["宣传", "隐瞒", "保密", "封锁"]
+  },
+  {
+    "word": "advice",
+    "phonetic": "ədˈvaɪs",
+    "sentence": "Can you give me some advice about choosing a career",
+    "options": ["建议", "命令", "批评", "指责"]
+  },
+  {
+    "word": "affair",
+    "phonetic": "əˈfer",
+    "sentence": "The government is handling this affair very carefully",
+    "options": ["事务", "闲暇", "娱乐", "休息"]
+  },
+  {
+    "word": "affect",
+    "phonetic": "əˈfekt",
+    "sentence": "The weather can affect your mood and energy levels",
+    "options": ["影响", "忽视", "保护", "隔离"]
+  },
+  {
+    "word": "afford",
+    "phonetic": "əˈfɔːrd",
+    "sentence": "I cannot afford to buy a new car right now",
+    "options": ["负担", "节省", "储存", "积累"]
+  },
+  {
+    "word": "afraid",
+    "phonetic": "əˈfreɪd",
+    "sentence": "She was afraid to speak in front of the large audience",
+    "options": ["害怕的", "勇敢的", "无畏的", "自信的"]
+  },
+  {
+    "word": "against",
+    "phonetic": "əˈɡenst",
+    "sentence": "He leaned against the wall to rest for a moment",
+    "options": ["反对", "支持", "拥护", "赞成"]
+  },
+  {
+    "word": "agency",
+    "phonetic": "ˈeɪdʒənsi",
+    "sentence": "She works for a travel agency in the city center",
+    "options": ["机构", "个人", "家庭", "自然"]
+  },
+  {
+    "word": "agenda",
+    "phonetic": "əˈdʒendə",
+    "sentence": "The chairman announced the agenda for the meeting",
+    "options": ["议程", "结果", "总结", "结论"]
+  },
+  {
+    "word": "aggressive",
+    "phonetic": "əˈɡresɪv",
+    "sentence": "The dog became aggressive when strangers approached",
+    "options": ["好斗的", "温和的", "友善的", "懦弱的"]
+  },
+  {
+    "word": "agree",
+    "phonetic": "əˈɡriː",
+    "sentence": "We all agree that this is the best solution",
+    "options": ["同意", "反对", "争论", "抗议"]
+  },
+  {
+    "word": "agriculture",
+    "phonetic": "ˈæɡrɪkʌltʃər",
+    "sentence": "Agriculture is the main industry in this rural area",
+    "options": ["农业", "工业", "商业", "服务业"]
+  },
+  {
+    "word": "ahead",
+    "phonetic": "əˈhed",
+    "sentence": "The road ahead is blocked due to construction",
+    "options": ["前面", "后面", "旁边", "下面"]
+  },
+  {
+    "word": "alarm",
+    "phonetic": "əˈlɑːrm",
+    "sentence": "The fire alarm woke everyone up in the middle of the night",
+    "options": ["警报", "安静", "平静", "安宁"]
+  },
+  {
+    "word": "alcohol",
+    "phonetic": "ˈælkəhɒl",
+    "sentence": "The doctor advised him to avoid alcohol completely",
+    "options": ["酒精", "水", "果汁", "牛奶"]
+  },
+  {
+    "word": "alive",
+    "phonetic": "əˈlaɪv",
+    "sentence": "The rescue team found the missing hikers alive",
+    "options": ["活着的", "死亡的", "昏迷的", "沉睡的"]
+  },
+  {
+    "word": "allow",
+    "phonetic": "əˈlaʊ",
+    "sentence": "My parents do not allow me to stay out after midnight",
+    "options": ["允许", "禁止", "阻止", "拒绝"]
+  },
+  {
+    "word": "almost",
+    "phonetic": "ˈɔːlmoʊst",
+    "sentence": "It is almost time for the school bell to ring",
+    "options": ["几乎", "完全", "彻底", "绝对"]
+  },
+  {
+    "word": "alone",
+    "phonetic": "əˈloʊn",
+    "sentence": "She prefers to study alone in the quiet library",
+    "options": ["独自", "一起", "共同", "结伴"]
+  },
+  {
+    "word": "along",
+    "phonetic": "əˈlɒŋ",
+    "sentence": "We walked along the beach and watched the sunset",
+    "options": ["沿着", "穿过", "远离", "背离"]
+  },
+  {
+    "word": "aloud",
+    "phonetic": "əˈlaʊd",
+    "sentence": "Please read the poem aloud so everyone can hear",
+    "options": ["大声地", "安静地", "默默地", "秘密地"]
+  },
+  {
+    "word": "alphabet",
+    "phonetic": "ˈælfəbet",
+    "sentence": "Children learn the alphabet before they start reading",
+    "options": ["字母表", "数字表", "符号表", "图形表"]
+  },
+  {
+    "word": "already",
+    "phonetic": "ɔːlˈredi",
+    "sentence": "I have already finished my homework for tonight",
+    "options": ["已经", "尚未", "从未", "将要"]
+  },
+  {
+    "word": "although",
+    "phonetic": "ɔːlˈðoʊ",
+    "sentence": "Although it was raining, we still went for a walk",
+    "options": ["虽然", "因为", "所以", "因此"]
+  },
+  {
+    "word": "altogether",
+    "phonetic": "ˌɔːltəˈɡeðər",
+    "sentence": "There were altogether fifty students in the auditorium",
+    "options": ["总共", "部分", "单独", "分别"]
+  },
+  {
+    "word": "amaze",
+    "phonetic": "əˈmeɪz",
+    "sentence": "The magician will amaze the audience with his tricks",
+    "options": ["使惊讶", "使无聊", "使厌烦", "使平静"]
+  },
+  {
+    "word": "ambition",
+    "phonetic": "æmˈbɪʃn",
+    "sentence": "His ambition is to become a successful doctor",
+    "options": ["雄心", "懒惰", "懈怠", "平庸"]
+  },
+  {
+    "word": "amount",
+    "phonetic": "əˈmaʊnt",
+    "sentence": "A large amount of money was spent on the project",
+    "options": ["数量", "缺乏", "短缺", "空虚"]
+  },
+  {
+    "word": "amuse",
+    "phonetic": "əˈmjuːz",
+    "sentence": "The clown amused the children with his funny jokes",
+    "options": ["逗乐", "惹怒", "使悲伤", "使恐惧"]
+  },
+  {
+    "word": "ancient",
+    "phonetic": "ˈeɪnʃənt",
+    "sentence": "We visited the ancient ruins of Rome last summer",
+    "options": ["古代的", "现代的", "未来的", "崭新的"]
+  },
+  {
+    "word": "anger",
+    "phonetic": "ˈæŋɡər",
+    "sentence": "His rude behavior filled her with anger",
+    "options": ["愤怒", "喜悦", "平静", "满足"]
+  },
+  {
+    "word": "angle",
+    "phonetic": "ˈæŋɡl",
+    "sentence": "You need to look at the problem from a different angle",
+    "options": ["角度", "直线", "平面", "曲线"]
+  },
+  {
+    "word": "announce",
+    "phonetic": "əˈnaʊns",
+    "sentence": "The principal will announce the exam results tomorrow",
+    "options": ["宣布", "隐瞒", "保密", "否认"]
+  },
+  {
+    "word": "annoy",
+    "phonetic": "əˈnɔɪ",
+    "sentence": "The loud music from next door began to annoy me",
+    "options": ["惹恼", "取悦", "安慰", "安抚"]
+  },
+  {
+    "word": "annual",
+    "phonetic": "ˈænjuəl",
+    "sentence": "The school holds an annual sports day every spring",
+    "options": ["每年的", "每月的", "每周的", "每日的"]
+  },
+  {
+    "word": "anxious",
+    "phonetic": "ˈæŋkʃəs",
+    "sentence": "She felt anxious about the upcoming final exam",
+    "options": ["焦虑的", "放松的", "平静的", "愉快的"]
+  },
+  {
+    "word": "apologize",
+    "phonetic": "əˈpɒlədʒaɪz",
+    "sentence": "I want to apologize for being late to the meeting",
+    "options": ["道歉", "指责", "抱怨", "抗议"]
+  },
+  {
+    "word": "apparent",
+    "phonetic": "əˈpærənt",
+    "sentence": "It was apparent that she had been crying",
+    "options": ["明显的", "隐藏的", "模糊的", "秘密的"]
+  },
+  {
+    "word": "appeal",
+    "phonetic": "əˈpiːl",
+    "sentence": "The lawyer decided to appeal against the court decision",
+    "options": ["呼吁", "忽视", "压制", "禁止"]
+  },
+  {
+    "word": "appear",
+    "phonetic": "əˈpɪər",
+    "sentence": "A smile began to appear on her face",
+    "options": ["出现", "消失", "隐藏", "离开"]
+  },
+  {
+    "word": "appetite",
+    "phonetic": "ˈæpɪtaɪt",
+    "sentence": "The long hike gave us a good appetite for dinner",
+    "options": ["食欲", "厌恶", "恶心", "饱胀"]
+  },
+  {
+    "word": "applaud",
+    "phonetic": "əˈplɔːd",
+    "sentence": "The audience began to applaud at the end of the performance",
+    "options": ["鼓掌", "嘲笑", "嘘声", "沉默"]
+  },
+  {
+    "word": "appoint",
+    "phonetic": "əˈpɔɪnt",
+    "sentence": "The board will appoint a new manager next week",
+    "options": ["任命", "罢免", "解雇", "撤职"]
+  },
+  {
+    "word": "appreciate",
+    "phonetic": "əˈpriːʃieɪt",
+    "sentence": "I really appreciate your help with this difficult task",
+    "options": ["感激", "轻视", "忽视", "怨恨"]
+  },
+  {
+    "word": "approach",
+    "phonetic": "əˈproʊtʃ",
+    "sentence": "Winter is approaching and the days are getting colder",
+    "options": ["接近", "远离", "离开", "后退"]
+  },
+  {
+    "word": "appropriate",
+    "phonetic": "əˈproʊpriət",
+    "sentence": "Please wear appropriate clothing for the interview",
+    "options": ["适当的", "不合适的", "错误的", "荒谬的"]
+  },
+  {
+    "word": "approve",
+    "phonetic": "əˈpruːv",
+    "sentence": "The committee did not approve the new proposal",
+    "options": ["批准", "否决", "反对", "拒绝"]
+  },
+  {
+    "word": "argue",
+    "phonetic": "ˈɑːrɡjuː",
+    "sentence": "They often argue about which movie to watch",
+    "options": ["争论", "同意", "和解", "妥协"]
+  },
+  {
+    "word": "arrange",
+    "phonetic": "əˈreɪndʒ",
+    "sentence": "I need to arrange a meeting with my advisor",
+    "options": ["安排", "取消", "打乱", "破坏"]
+  },
+  {
+    "word": "arrest",
+    "phonetic": "əˈrest",
+    "sentence": "The police had to arrest the suspect at the airport",
+    "options": ["逮捕", "释放", "保护", "护送"]
+  },
+  {
+    "word": "arrival",
+    "phonetic": "əˈraɪvl",
+    "sentence": "We are waiting for the arrival of the flight from Paris",
+    "options": ["到达", "离开", "出发", "缺席"]
+  },
+  {
+    "word": "article",
+    "phonetic": "ˈɑːrtɪkl",
+    "sentence": "She wrote an interesting article about climate change",
+    "options": ["文章", "图画", "音乐", "视频"]
+  },
+  {
+    "word": "ashamed",
+    "phonetic": "əˈʃeɪmd",
+    "sentence": "He felt ashamed of his rude behavior at the party",
+    "options": ["羞愧的", "骄傲的", "自豪的", "得意的"]
+  },
+  {
+    "word": "aspect",
+    "phonetic": "ˈæspekt",
+    "sentence": "We need to consider every aspect of the problem",
+    "options": ["方面", "整体", "全部", "总结"]
+  },
+  {
+    "word": "assemble",
+    "phonetic": "əˈsembl",
+    "sentence": "The workers will assemble the furniture in your home",
+    "options": ["组装", "拆卸", "破坏", "分散"]
+  },
+  {
+    "word": "assist",
+    "phonetic": "əˈsɪst",
+    "sentence": "Could you assist me with carrying these heavy boxes",
+    "options": ["帮助", "阻碍", "妨碍", "干扰"]
+  },
+  {
+    "word": "assume",
+    "phonetic": "əˈsuːm",
+    "sentence": "I assume that you have already read the report",
+    "options": ["假设", "证实", "证明", "确定"]
+  },
+  {
+    "word": "assure",
+    "phonetic": "əˈʃʊr",
+    "sentence": "I can assure you that the product is of high quality",
+    "options": ["保证", "怀疑", "否认", "质疑"]
+  },
+  {
+    "word": "astonish",
+    "phonetic": "əˈstɒnɪʃ",
+    "sentence": "The news will astonish everyone in the community",
+    "options": ["使惊讶", "使平静", "使无聊", "使厌烦"]
+  },
+  {
+    "word": "attach",
+    "phonetic": "əˈtætʃ",
+    "sentence": "Please attach your resume to the application form",
+    "options": ["附上", "分离", "移除", "丢弃"]
+  },
+  {
+    "word": "attack",
+    "phonetic": "əˈtæk",
+    "sentence": "The army planned to attack the enemy at dawn",
+    "options": ["攻击", "防守", "撤退", "投降"]
+  },
+  {
+    "word": "attempt",
+    "phonetic": "əˈtempt",
+    "sentence": "He made an attempt to break the world record",
+    "options": ["尝试", "放弃", "逃避", "拒绝"]
+  },
+  {
+    "word": "attend",
+    "phonetic": "əˈtend",
+    "sentence": "How many students will attend the lecture today",
+    "options": ["参加", "缺席", "逃避", "拒绝"]
+  },
+  {
+    "word": "attention",
+    "phonetic": "əˈtenʃn",
+    "sentence": "Please pay attention to the safety instructions",
+    "options": ["注意", "忽视", "分心", "疏忽"]
+  },
+  {
+    "word": "attitude",
+    "phonetic": "ˈætɪtuːd",
+    "sentence": "Your attitude towards work determines your success",
+    "options": ["态度", "行为", "结果", "能力"]
+  },
+  {
+    "word": "attract",
+    "phonetic": "əˈtrækt",
+    "sentence": "The beautiful garden attracts many visitors every year",
+    "options": ["吸引", "排斥", "驱赶", "拒绝"]
+  },
+  {
+    "word": "audience",
+    "phonetic": "ˈɔːdiəns",
+    "sentence": "The audience gave the performers a standing ovation",
+    "options": ["观众", "演员", "导演", "编剧"]
+  },
+  {
+    "word": "authority",
+    "phonetic": "əˈθɔːrəti",
+    "sentence": "The government has the authority to make new laws",
+    "options": ["权威", "平民", "下属", "服从"]
+  },
+  {
+    "word": "automatic",
+    "phonetic": "ˌɔːtəˈmætɪk",
+    "sentence": "This car has an automatic transmission system",
+    "options": ["自动的", "手动的", "人工的", "机械的"]
+  },
+  {
+    "word": "available",
+    "phonetic": "əˈveɪləbl",
+    "sentence": "The book is available at the local library",
+    "options": ["可获得的", "缺失的", "稀缺的", "独占的"]
+  },
+  {
+    "word": "average",
+    "phonetic": "ˈævərɪdʒ",
+    "sentence": "The average temperature in July is about 30 degrees",
+    "options": ["平均的", "极端的", "特殊的", "异常的"]
+  },
+  {
+    "word": "avoid",
+    "phonetic": "əˈvɔɪd",
+    "sentence": "You should avoid eating too much sugar",
+    "options": ["避免", "追求", "寻找", "迎接"]
+  },
+  {
+    "word": "award",
+    "phonetic": "əˈwɔːrd",
+    "sentence": "She received an award for her outstanding achievement",
+    "options": ["奖励", "惩罚", "批评", "指责"]
+  },
+  {
+    "word": "aware",
+    "phonetic": "əˈwer",
+    "sentence": "Are you aware of the risks involved in this activity",
+    "options": ["意识到的", "无知的", "盲目的", "疏忽的"]
+  },
+  {
+    "word": "awkward",
+    "phonetic": "ˈɔːkwərd",
+    "sentence": "There was an awkward silence after his strange comment",
+    "options": ["尴尬的", "自然的", "流畅的", "舒适的"]
+  },
+  {
+    "word": "background",
+    "phonetic": "ˈbækɡraʊnd",
+    "sentence": "She has a strong background in computer science",
+    "options": ["背景", "前景", "表面", "外观"]
+  },
+  {
+    "word": "balance",
+    "phonetic": "ˈbæləns",
+    "sentence": "You need to balance work and personal life",
+    "options": ["平衡", "失衡", "倾斜", "倒塌"]
+  },
+  {
+    "word": "ban",
+    "phonetic": "bæn",
+    "sentence": "The government decided to ban smoking in public places",
+    "options": ["禁止", "允许", "鼓励", "提倡"]
+  },
+  {
+    "word": "barely",
+    "phonetic": "ˈberli",
+    "sentence": "I barely had time to finish my breakfast this morning",
+    "options": ["几乎不", "完全", "充分", "大量"]
+  },
+  {
+    "word": "bargain",
+    "phonetic": "ˈbɑːrɡən",
+    "sentence": "I got a great bargain on this jacket at the sale",
+    "options": ["便宜货", "奢侈品", "正品", "赠品"]
+  },
+  {
+    "word": "barrier",
+    "phonetic": "ˈbæriər",
+    "sentence": "Language can be a barrier to communication",
+    "options": ["障碍", "通道", "桥梁", "捷径"]
+  },
+  {
+    "word": "basis",
+    "phonetic": "ˈbeɪsɪs",
+    "sentence": "We meet on a regular basis to discuss progress",
+    "options": ["基础", "顶端", "结果", "终点"]
+  },
+  {
+    "word": "battle",
+    "phonetic": "ˈbætl",
+    "sentence": "The soldiers fought bravely in the final battle",
+    "options": ["战斗", "和平", "谈判", "和解"]
+  },
+  {
+    "word": "behave",
+    "phonetic": "bɪˈheɪv",
+    "sentence": "Children should learn to behave properly in public",
+    "options": ["表现", "隐藏", "伪装", "逃避"]
+  },
+  {
+    "word": "belief",
+    "phonetic": "bɪˈliːf",
+    "sentence": "It is my belief that education can change lives",
+    "options": ["信念", "怀疑", "否定", "动摇"]
+  },
+  {
+    "word": "belong",
+    "phonetic": "bɪˈlɒŋ",
+    "sentence": "This book belongs to the school library",
+    "options": ["属于", "分离", "排斥", "丢失"]
+  },
+  {
+    "word": "benefit",
+    "phonetic": "ˈbenɪfɪt",
+    "sentence": "Regular exercise has many health benefits",
+    "options": ["好处", "坏处", "危害", "损失"]
+  }
+]

@@ -1,0 +1,530 @@
+[
+  {
+    "word": "apple",
+    "phonetic": "ˈæpl",
+    "sentence": "I eat an apple every morning for breakfast.",
+    "options": ["苹果", "香蕉", "橙子", "葡萄"]
+  },
+  {
+    "word": "book",
+    "phonetic": "bʊk",
+    "sentence": "This book is very interesting.",
+    "options": ["书", "笔", "书包", "桌子"]
+  },
+  {
+    "word": "cat",
+    "phonetic": "kæt",
+    "sentence": "The cat likes to sleep on the sofa.",
+    "options": ["猫", "狗", "鸟", "兔子"]
+  },
+  {
+    "word": "dog",
+    "phonetic": "dɒɡ",
+    "sentence": "My dog can run very fast.",
+    "options": ["狗", "猪", "鸭子", "小鸡"]
+  },
+  {
+    "word": "egg",
+    "phonetic": "eɡ",
+    "sentence": "I have an egg for breakfast.",
+    "options": ["鸡蛋", "牛奶", "面包", "米饭"]
+  },
+  {
+    "word": "fish",
+    "phonetic": "fɪʃ",
+    "sentence": "There is a small fish in the river.",
+    "options": ["鱼", "青蛙", "螃蟹", "乌龟"]
+  },
+  {
+    "word": "goat",
+    "phonetic": "ɡəʊt",
+    "sentence": "The goat likes eating grass.",
+    "options": ["山羊", "绵羊", "小马", "小牛"]
+  },
+  {
+    "word": "hat",
+    "phonetic": "hæt",
+    "sentence": "She wears a red hat in summer.",
+    "options": ["帽子", "围巾", "手套", "鞋子"]
+  },
+  {
+    "word": "ice",
+    "phonetic": "aɪs",
+    "sentence": "Water can turn into ice in cold weather.",
+    "options": ["冰", "雨", "雪", "雾"]
+  },
+  {
+    "word": "juice",
+    "phonetic": "dʒuːs",
+    "sentence": "I want to drink some orange juice.",
+    "options": ["果汁", "可乐", "茶", "咖啡"]
+  },
+  {
+    "word": "kite",
+    "phonetic": "kaɪt",
+    "sentence": "We fly a kite in the park.",
+    "options": ["风筝", "皮球", "玩具车", "积木"]
+  },
+  {
+    "word": "leg",
+    "phonetic": "leɡ",
+    "sentence": "My left leg is a little tired.",
+    "options": ["腿", "手臂", "耳朵", "鼻子"]
+  },
+  {
+    "word": "milk",
+    "phonetic": "mɪlk",
+    "sentence": "Drink milk to keep healthy.",
+    "options": ["牛奶", "酸奶", "水", "汤"]
+  },
+  {
+    "word": "nose",
+    "phonetic": "nəʊz",
+    "sentence": "We can smell with our nose.",
+    "options": ["鼻子", "嘴巴", "眼睛", "眉毛"]
+  },
+  {
+    "word": "orange",
+    "phonetic": "ˈɒrɪndʒ",
+    "sentence": "This orange tastes sweet.",
+    "options": ["橙子", "梨", "西瓜", "桃子"]
+  },
+  {
+    "word": "pen",
+    "phonetic": "pen",
+    "sentence": "I write words with my pen.",
+    "options": ["钢笔", "尺子", "橡皮", "蜡笔"]
+  },
+  {
+    "word": "queen",
+    "phonetic": "kwiːn",
+    "sentence": "The queen lives in a big palace.",
+    "options": ["女王", "国王", "公主", "王子"]
+  },
+  {
+    "word": "rabbit",
+    "phonetic": "ˈræbɪt",
+    "sentence": "The rabbit has long ears.",
+    "options": ["兔子", "松鼠", "仓鼠", "老鼠"]
+  },
+  {
+    "word": "sun",
+    "phonetic": "sʌn",
+    "sentence": "The sun rises in the east.",
+    "options": ["太阳", "月亮", "星星", "云朵"]
+  },
+  {
+    "word": "tiger",
+    "phonetic": "ˈtaɪɡə",
+    "sentence": "The tiger is a strong animal.",
+    "options": ["老虎", "狮子", "豹子", "熊"]
+  },
+  {
+    "word": "umbrella",
+    "phonetic": "ʌmˈbrelə",
+    "sentence": "Take an umbrella when it rains.",
+    "options": ["雨伞", "雨衣", "背包", "水壶"]
+  },
+  {
+    "word": "violin",
+    "phonetic": "ˌvaɪəˈlɪn",
+    "sentence": "She can play the violin well.",
+    "options": ["小提琴", "钢琴", "鼓", "吉他"]
+  },
+  {
+    "word": "water",
+    "phonetic": "ˈwɔːtə",
+    "sentence": "Plants need water to grow.",
+    "options": ["水", "泥土", "阳光", "空气"]
+  },
+  {
+    "word": "box",
+    "phonetic": "bɒks",
+    "sentence": "Put your toys into the box.",
+    "options": ["盒子", "袋子", "篮子", "瓶子"]
+  },
+  {
+    "word": "yellow",
+    "phonetic": "ˈjeləʊ",
+    "sentence": "The banana is yellow.",
+    "options": ["黄色", "绿色", "紫色", "棕色"]
+  },
+  {
+    "word": "zoo",
+    "phonetic": "zuː",
+    "sentence": "We will visit the zoo this Sunday.",
+    "options": ["动物园", "农场", "花园", "博物馆"]
+  },
+  {
+    "word": "school",
+    "phonetic": "skuːl",
+    "sentence": "I go to school at seven o'clock.",
+    "options": ["学校", "医院", "商店", "图书馆"]
+  },
+  {
+    "word": "teacher",
+    "phonetic": "ˈtiːtʃə",
+    "sentence": "Our teacher is very kind to us.",
+    "options": ["老师", "医生", "司机", "厨师"]
+  },
+  {
+    "word": "student",
+    "phonetic": "ˈstjuːdnt",
+    "sentence": "Every student should study hard.",
+    "options": ["学生", "工人", "农民", "警察"]
+  },
+  {
+    "word": "friend",
+    "phonetic": "frend",
+    "sentence": "Lily is my best friend.",
+    "options": ["朋友", "邻居", "亲戚", "同学"]
+  },
+  {
+    "word": "family",
+    "phonetic": "ˈfæməli",
+    "sentence": "I love my whole family.",
+    "options": ["家庭", "房间", "村庄", "城市"]
+  },
+  {
+    "word": "mother",
+    "phonetic": "ˈmʌðə",
+    "sentence": "My mother cooks nice food for me.",
+    "options": ["妈妈", "奶奶", "姑姑", "阿姨"]
+  },
+  {
+    "word": "father",
+    "phonetic": "ˈfɑːðə",
+    "sentence": "My father likes reading newspapers.",
+    "options": ["爸爸", "爷爷", "叔叔", "舅舅"]
+  },
+  {
+    "word": "sister",
+    "phonetic": "ˈsɪstə",
+    "sentence": "My little sister likes drawing pictures.",
+    "options": ["姐妹", "表妹", "堂姐", "侄女"]
+  },
+  {
+    "word": "brother",
+    "phonetic": "ˈbrʌðə",
+    "sentence": "My brother plays basketball after school.",
+    "options": ["兄弟", "表哥", "堂弟", "侄子"]
+  },
+  {
+    "word": "hand",
+    "phonetic": "hænd",
+    "sentence": "Wash your hand before eating.",
+    "options": ["手", "头", "肩膀", "膝盖"]
+  },
+  {
+    "word": "foot",
+    "phonetic": "fʊt",
+    "sentence": "We walk on our foot.",
+    "options": ["脚", "脚趾", "小腿", "脚跟"]
+  },
+  {
+    "word": "eye",
+    "phonetic": "aɪ",
+    "sentence": "We see things with our eye.",
+    "options": ["眼睛", "睫毛", "脸颊", "额头"]
+  },
+  {
+    "word": "ear",
+    "phonetic": "ɪə",
+    "sentence": "We listen to music with our ear.",
+    "options": ["耳朵", "头发", "脖子", "下巴"]
+  },
+  {
+    "word": "chair",
+    "phonetic": "tʃeə",
+    "sentence": "Please sit down on the chair.",
+    "options": ["椅子", "床", "沙发", "凳子"]
+  },
+  {
+    "word": "desk",
+    "phonetic": "desk",
+    "sentence": "Put your books on the desk.",
+    "options": ["书桌", "橱柜", "窗台", "鞋柜"]
+  },
+  {
+    "word": "door",
+    "phonetic": "dɔː",
+    "sentence": "Please close the door quietly.",
+    "options": ["门", "窗户", "墙壁", "地板"]
+  },
+  {
+    "word": "window",
+    "phonetic": "ˈwɪndəʊ",
+    "sentence": "Open the window to get fresh air.",
+    "options": ["窗户", "窗帘", "玻璃", "门框"]
+  },
+  {
+    "word": "light",
+    "phonetic": "laɪt",
+    "sentence": "Turn on the light, it is dark.",
+    "options": ["灯", "风扇", "钟表", "冰箱"]
+  },
+  {
+    "word": "clock",
+    "phonetic": "klɒk",
+    "sentence": "The clock tells us the time.",
+    "options": ["钟表", "日历", "闹钟", "台灯"]
+  },
+  {
+    "word": "bag",
+    "phonetic": "bæɡ",
+    "sentence": "I carry my bag to school every day.",
+    "options": ["书包", "钱包", "手提包", "行李箱"]
+  },
+  {
+    "word": "ruler",
+    "phonetic": "ˈruːlə",
+    "sentence": "I use a ruler to draw straight lines.",
+    "options": ["尺子", "圆规", "剪刀", "胶带"]
+  },
+  {
+    "word": "eraser",
+    "phonetic": "ɪˈreɪzə",
+    "sentence": "You can clean wrong words with an eraser.",
+    "options": ["橡皮", "墨水", "彩笔", "文件夹"]
+  },
+  {
+    "word": "bread",
+    "phonetic": "bred",
+    "sentence": "I eat bread and milk for breakfast.",
+    "options": ["面包", "饼干", "蛋糕", "汉堡"]
+  },
+  {
+    "word": "rice",
+    "phonetic": "raɪs",
+    "sentence": "Chinese people like eating rice.",
+    "options": ["米饭", "面条", "饺子", "馄饨"]
+  },
+  {
+    "word": "meat",
+    "phonetic": "miːt",
+    "sentence": "My mother cooks meat for dinner.",
+    "options": ["肉", "青菜", "豆腐", "土豆"]
+  },
+  {
+    "word": "cake",
+    "phonetic": "keɪk",
+    "sentence": "We eat cake on birthday.",
+    "options": ["蛋糕", "糖果", "巧克力", "泡芙"]
+  },
+  {
+    "word": "bird",
+    "phonetic": "bɜːd",
+    "sentence": "The bird can fly high in the sky.",
+    "options": ["小鸟", "蜻蜓", "蝴蝶", "蜜蜂"]
+  },
+  {
+    "word": "bear",
+    "phonetic": "beə",
+    "sentence": "The bear likes eating honey.",
+    "options": ["熊", "考拉", "麋鹿", "狐狸"]
+  },
+  {
+    "word": "pig",
+    "phonetic": "pɪɡ",
+    "sentence": "The pig lives on the farm.",
+    "options": ["猪", "牛", "马", "鸡"]
+  },
+  {
+    "word": "horse",
+    "phonetic": "hɔːs",
+    "sentence": "The horse can run very quickly.",
+    "options": ["马", "骆驼", "毛驴", "斑马"]
+  },
+  {
+    "word": "flower",
+    "phonetic": "ˈflaʊə",
+    "sentence": "There are beautiful flowers in the garden.",
+    "options": ["花", "小草", "大树", "藤蔓"]
+  },
+  {
+    "word": "tree",
+    "phonetic": "triː",
+    "sentence": "Birds build homes in the tree.",
+    "options": ["树", "灌木", "竹林", "花丛"]
+  },
+  {
+    "word": "grass",
+    "phonetic": "ɡrɑːs",
+    "sentence": "Sheep like eating green grass.",
+    "options": ["草", "落叶", "苔藓", "麦苗"]
+  },
+  {
+    "word": "river",
+    "phonetic": "ˈrɪvə",
+    "sentence": "A clear river runs through the town.",
+    "options": ["小河", "大海", "湖泊", "池塘"]
+  },
+  {
+    "word": "sea",
+    "phonetic": "siː",
+    "sentence": "Many kinds of fish live in the sea.",
+    "options": ["大海", "江河", "泉水", "小溪"]
+  },
+  {
+    "word": "hill",
+    "phonetic": "hɪl",
+    "sentence": "We climb the hill on weekends.",
+    "options": ["小山", "高山", "丘陵", "悬崖"]
+  },
+  {
+    "word": "cloud",
+    "phonetic": "klaʊd",
+    "sentence": "White cloud floats in the blue sky.",
+    "options": ["云朵", "狂风", "闪电", "彩虹"]
+  },
+  {
+    "word": "rain",
+    "phonetic": "reɪn",
+    "sentence": "The rain makes the ground wet.",
+    "options": ["雨", "霜", "冰雹", "露水"]
+  },
+  {
+    "word": "snow",
+    "phonetic": "snəʊ",
+    "sentence": "We can make snowmen when it snows.",
+    "options": ["雪", "雾", "沙尘", "寒风"]
+  },
+  {
+    "word": "wind",
+    "phonetic": "wɪnd",
+    "sentence": "The wind blows the leaves away.",
+    "options": ["风", "雷声", "浪潮", "霞光"]
+  },
+  {
+    "word": "park",
+    "phonetic": "pɑːk",
+    "sentence": "Children play games in the park.",
+    "options": ["公园", "广场", "操场", "游乐园"]
+  },
+  {
+    "word": "farm",
+    "phonetic": "fɑːm",
+    "sentence": "Uncle Tom works on the farm.",
+    "options": ["农场", "林场", "渔场", "牧场"]
+  },
+  {
+    "word": "shop",
+    "phonetic": "ʃɒp",
+    "sentence": "My mum goes to the shop to buy fruit.",
+    "options": ["商店", "餐馆", "银行", "邮局"]
+  },
+  {
+    "word": "hospital",
+    "phonetic": "ˈhɒspɪtl",
+    "sentence": "If you feel sick, go to the hospital.",
+    "options": ["医院", "诊所", "药房", "卫生站"]
+  },
+  {
+    "word": "run",
+    "phonetic": "rʌn",
+    "sentence": "I run every morning to keep fit.",
+    "options": ["跑", "跳", "走", "爬"]
+  },
+  {
+    "word": "jump",
+    "phonetic": "dʒʌmp",
+    "sentence": "The rabbit can jump far.",
+    "options": ["跳", "蹲", "坐", "躺"]
+  },
+  {
+    "word": "walk",
+    "phonetic": "wɔːk",
+    "sentence": "I walk home after school.",
+    "options": ["走路", "骑行", "游泳", "滑行"]
+  },
+  {
+    "word": "eat",
+    "phonetic": "iːt",
+    "sentence": "We eat three meals every day.",
+    "options": ["吃", "喝", "闻", "尝"]
+  },
+  {
+    "word": "drink",
+    "phonetic": "drɪŋk",
+    "sentence": "Please drink more water every day.",
+    "options": ["喝", "吞咽", "咀嚼", "吮吸"]
+  },
+  {
+    "word": "read",
+    "phonetic": "riːd",
+    "sentence": "I like to read storybooks before bed.",
+    "options": ["阅读", "书写", "画画", "歌唱"]
+  },
+  {
+    "word": "write",
+    "phonetic": "raɪt",
+    "sentence": "I write homework every evening.",
+    "options": ["写", "涂抹", "打印", "粘贴"]
+  },
+  {
+    "word": "sing",
+    "phonetic": "sɪŋ",
+    "sentence": "She can sing many nice songs.",
+    "options": ["唱歌", "舞蹈", "演奏", "朗诵"]
+  },
+  {
+    "word": "dance",
+    "phonetic": "dɑːns",
+    "sentence": "Girls love to dance on the stage.",
+    "options": ["跳舞", "表演", "弹奏", "比赛"]
+  },
+  {
+    "word": "happy",
+    "phonetic": "ˈhæpi",
+    "sentence": "I feel happy to play with friends.",
+    "options": ["开心的", "难过的", "生气的", "害怕的"]
+  },
+  {
+    "word": "sad",
+    "phonetic": "sæd",
+    "sentence": "He is sad because he loses his toy.",
+    "options": ["伤心的", "兴奋的", "安静的", "忙碌的"]
+  },
+  {
+    "word": "big",
+    "phonetic": "bɪɡ",
+    "sentence": "That elephant is very big.",
+    "options": ["大的", "小的", "高的", "矮的"]
+  },
+  {
+    "word": "small",
+    "phonetic": "smɔːl",
+    "sentence": "This mouse is small and cute.",
+    "options": ["小的", "巨大的", "宽阔的", "狭窄的"]
+  },
+  {
+    "word": "tall",
+    "phonetic": "tɔːl",
+    "sentence": "My father is very tall.",
+    "options": ["高的", "胖的", "瘦的", "短的"]
+  },
+  {
+    "word": "short",
+    "phonetic": "ʃɔːt",
+    "sentence": "The little boy is short.",
+    "options": ["矮的；短的", "修长的", "强壮的", "圆润的"]
+  },
+  {
+    "word": "hot",
+    "phonetic": "hɒt",
+    "sentence": "Summer is usually very hot.",
+    "options": ["炎热的", "寒冷的", "温暖的", "凉爽的"]
+  },
+  {
+    "word": "cold",
+    "phonetic": "kəʊld",
+    "sentence": "It gets cold in winter.",
+    "options": ["寒冷的", "闷热的", "干燥的", "潮湿的"]
+  },
+  {
+    "word": "new",
+    "phonetic": "njuː",
+    "sentence": "I get a new pencil box today.",
+    "options": ["新的", "旧的", "脏的", "破的"]
+  }
+  ]

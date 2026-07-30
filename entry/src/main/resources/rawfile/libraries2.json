@@ -1,0 +1,530 @@
+[
+  {
+    "word": "adequate",
+    "phonetic": "ˈædɪkwət",
+    "sentence": "The school provides adequate resources for students' research.",
+    "options": ["充足的", "匮乏的", "昂贵的", "简易的"]
+  },
+  {
+    "word": "beautiful",
+    "phonetic": "ˈbjuːtɪfl",
+    "sentence": "The garden has beautiful flowers in spring.",
+    "options": ["美丽的", "丑陋的", "高大的", "矮小的"]
+  },
+  {
+    "word": "careful",
+    "phonetic": "ˈkeəfl",
+    "sentence": "Please be careful when crossing the street.",
+    "options": ["小心的", "粗心的", "快速的", "缓慢的"]
+  },
+  {
+    "word": "delicious",
+    "phonetic": "dɪˈlɪʃəs",
+    "sentence": "My mother cooks delicious food every day.",
+    "options": ["美味的", "难吃的", "新鲜的", "过期的"]
+  },
+  {
+    "word": "excellent",
+    "phonetic": "ˈeksələnt",
+    "sentence": "She got an excellent grade on the test.",
+    "options": ["优秀的", "普通的", "糟糕的", "一般的"]
+  },
+  {
+    "word": "friendly",
+    "phonetic": "ˈfrendli",
+    "sentence": "The new student is very friendly to everyone.",
+    "options": ["友好的", "冷漠的", "生气的", "害羞的"]
+  },
+  {
+    "word": "generous",
+    "phonetic": "ˈdʒenərəs",
+    "sentence": "He is generous and always shares his toys.",
+    "options": ["慷慨的", "吝啬的", "自私的", "贪婪的"]
+  },
+  {
+    "word": "honest",
+    "phonetic": "ˈɒnɪst",
+    "sentence": "An honest person always tells the truth.",
+    "options": ["诚实的", "虚伪的", "狡猾的", "欺骗的"]
+  },
+  {
+    "word": "important",
+    "phonetic": "ɪmˈpɔːtnt",
+    "sentence": "It is important to brush your teeth daily.",
+    "options": ["重要的", "次要的", "无关的", "微小的"]
+  },
+  {
+    "word": "kind",
+    "phonetic": "kaɪnd",
+    "sentence": "She is kind to animals and helps them.",
+    "options": ["善良的", "残忍的", "冷酷的", "恶毒的"]
+  },
+  {
+    "word": "lazy",
+    "phonetic": "ˈleɪzi",
+    "sentence": "Don't be lazy, finish your homework first.",
+    "options": ["懒惰的", "勤奋的", "积极的", "主动的"]
+  },
+  {
+    "word": "modern",
+    "phonetic": "ˈmɒdn",
+    "sentence": "They live in a modern apartment building.",
+    "options": ["现代的", "古老的", "传统的", "陈旧的"]
+  },
+  {
+    "word": "nervous",
+    "phonetic": "ˈnɜːvəs",
+    "sentence": "I feel nervous before the exam starts.",
+    "options": ["紧张的", "放松的", "冷静的", "自信的"]
+  },
+  {
+    "word": "ordinary",
+    "phonetic": "ˈɔːdnri",
+    "sentence": "It was just an ordinary day at school.",
+    "options": ["普通的", "特别的", "非凡的", "独特的"]
+  },
+  {
+    "word": "patient",
+    "phonetic": "ˈpeɪʃnt",
+    "sentence": "The teacher is patient with all students.",
+    "options": ["耐心的", "急躁的", "焦虑的", "匆忙的"]
+  },
+  {
+    "word": "quiet",
+    "phonetic": "ˈkwaɪət",
+    "sentence": "Please keep quiet in the library.",
+    "options": ["安静的", "吵闹的", "喧哗的", "嘈杂的"]
+  },
+  {
+    "word": "rich",
+    "phonetic": "rɪtʃ",
+    "sentence": "The soil is rich and good for growing plants.",
+    "options": ["富有的", "贫穷的", "贫瘠的", "缺乏的"]
+  },
+  {
+    "word": "simple",
+    "phonetic": "ˈsɪmpl",
+    "sentence": "The math problem is simple to solve.",
+    "options": ["简单的", "复杂的", "困难的", "繁琐的"]
+  },
+  {
+    "word": "talented",
+    "phonetic": "ˈtæləntɪd",
+    "sentence": "She is a talented musician who plays piano well.",
+    "options": ["有才华的", "平庸的", "无能的", "普通的"]
+  },
+  {
+    "word": "unique",
+    "phonetic": "juˈniːk",
+    "sentence": "Each snowflake has a unique pattern.",
+    "options": ["独特的", "普通的", "常见的", "相似的"]
+  },
+  {
+    "word": "valuable",
+    "phonetic": "ˈvæljuəbl",
+    "sentence": "Time is more valuable than money.",
+    "options": ["宝贵的", "廉价的", "无用的", "浪费的"]
+  },
+  {
+    "word": "wise",
+    "phonetic": "waɪz",
+    "sentence": "The old man gave us wise advice.",
+    "options": ["智慧的", "愚蠢的", "无知的", "糊涂的"]
+  },
+  {
+    "word": "young",
+    "phonetic": "jʌŋ",
+    "sentence": "Young children need lots of sleep.",
+    "options": ["年轻的", "年老的", "成熟的", "衰老的"]
+  },
+  {
+    "word": "active",
+    "phonetic": "ˈæktɪv",
+    "sentence": "Children should stay active and exercise daily.",
+    "options": ["活跃的", "静止的", "被动的", "懒惰的"]
+  },
+  {
+    "word": "brave",
+    "phonetic": "breɪv",
+    "sentence": "The brave firefighter saved the cat from the tree.",
+    "options": ["勇敢的", "胆小的", "怯懦的", "恐惧的"]
+  },
+  {
+    "word": "clever",
+    "phonetic": "ˈklevə",
+    "sentence": "The clever student solved the puzzle quickly.",
+    "options": ["聪明的", "愚笨的", "迟钝的", "呆板的"]
+  },
+  {
+    "word": "dirty",
+    "phonetic": "ˈdɜːti",
+    "sentence": "Your shoes are dirty after playing outside.",
+    "options": ["脏的", "干净的", "整洁的", "清新的"]
+  },
+  {
+    "word": "early",
+    "phonetic": "ˈɜːli",
+    "sentence": "We arrived early for the movie.",
+    "options": ["早的", "晚的", "迟到的", "延后的"]
+  },
+  {
+    "word": "fresh",
+    "phonetic": "freʃ",
+    "sentence": "I like to eat fresh fruit every morning.",
+    "options": ["新鲜的", "腐烂的", "过期的", "陈旧的"]
+  },
+  {
+    "word": "gentle",
+    "phonetic": "ˈdʒentl",
+    "sentence": "Be gentle when holding the baby bird.",
+    "options": ["温柔的", "粗暴的", "猛烈的", "强硬的"]
+  },
+  {
+    "word": "happy",
+    "phonetic": "ˈhæpi",
+    "sentence": "The children are happy during summer vacation.",
+    "options": ["快乐的", "悲伤的", "痛苦的", "忧郁的"]
+  },
+  {
+    "word": "intelligent",
+    "phonetic": "ɪnˈtelɪdʒənt",
+    "sentence": "Dolphins are very intelligent animals.",
+    "options": ["聪明的", "愚钝的", "无知的", "低能的"]
+  },
+  {
+    "word": "joint",
+    "phonetic": "dʒɔɪnt",
+    "sentence": "We worked on a joint project together.",
+    "options": ["共同的", "单独的", "个人的", "私人的"]
+  },
+  {
+    "word": "keen",
+    "phonetic": "kiːn",
+    "sentence": "She is keen on learning new languages.",
+    "options": ["热心的", "冷淡的", "漠不关心的", "厌倦的"]
+  },
+  {
+    "word": "loud",
+    "phonetic": "laʊd",
+    "sentence": "The music is too loud, please turn it down.",
+    "options": ["大声的", "小声的", "微弱的", "轻柔的"]
+  },
+  {
+    "word": "messy",
+    "phonetic": "ˈmesi",
+    "sentence": "His room is messy with clothes everywhere.",
+    "options": ["凌乱的", "整洁的", "有序的", "干净的"]
+  },
+  {
+    "word": "natural",
+    "phonetic": "ˈnætʃrəl",
+    "sentence": "Natural foods are better for your health.",
+    "options": ["自然的", "人工的", "合成的", "制造的"]
+  },
+  {
+    "word": "obvious",
+    "phonetic": "ˈɒbviəs",
+    "sentence": "It is obvious that she studied hard.",
+    "options": ["明显的", "隐藏的", "模糊的", "隐晦的"]
+  },
+  {
+    "word": "polite",
+    "phonetic": "pəˈlaɪt",
+    "sentence": "Always be polite when talking to elders.",
+    "options": ["礼貌的", "粗鲁的", "无礼的", "冒犯的"]
+  },
+  {
+    "word": "quick",
+    "phonetic": "kwɪk",
+    "sentence": "Please give me a quick answer.",
+    "options": ["快速的", "缓慢的", "迟钝的", "拖延的"]
+  },
+  {
+    "word": "rare",
+    "phonetic": "reə",
+    "sentence": "This is a rare species of butterfly.",
+    "options": ["稀有的", "常见的", "普通的", "频繁的"]
+  },
+  {
+    "word": "safe",
+    "phonetic": "seɪf",
+    "sentence": "Wear a helmet to stay safe while cycling.",
+    "options": ["安全的", "危险的", "风险的", "有害的"]
+  },
+  {
+    "word": "tall",
+    "phonetic": "tɔːl",
+    "sentence": "The tall tree provides shade in summer.",
+    "options": ["高的", "矮的", "低的", "短小的"]
+  },
+  {
+    "word": "useful",
+    "phonetic": "ˈjuːsfl",
+    "sentence": "This tool is very useful for fixing things.",
+    "options": ["有用的", "无用的", "废品的", "多余的"]
+  },
+  {
+    "word": "vast",
+    "phonetic": "vɑːst",
+    "sentence": "The ocean is vast and deep.",
+    "options": ["广阔的", "狭小的", "有限的", "微小的"]
+  },
+  {
+    "word": "warm",
+    "phonetic": "wɔːm",
+    "sentence": "The warm sun feels nice on cold days.",
+    "options": ["温暖的", "寒冷的", "冰冷的", "凉爽的"]
+  },
+  {
+    "word": "weak",
+    "phonetic": "wiːk",
+    "sentence": "After being sick, he felt weak and tired.",
+    "options": ["虚弱的", "强壮的", "有力的", "健壮的"]
+  },
+  {
+    "word": "yellow",
+    "phonetic": "ˈjeləʊ",
+    "sentence": "Bananas turn yellow when they are ripe.",
+    "options": ["黄色的", "红色的", "蓝色的", "绿色的"]
+  },
+  {
+    "word": "zealous",
+    "phonetic": "ˈzeləs",
+    "sentence": "She is zealous about protecting the environment.",
+    "options": ["热情的", "冷漠的", "消极的", "怠慢的"]
+  },
+  {
+    "word": "angry",
+    "phonetic": "ˈæŋɡri",
+    "sentence": "Don't get angry over small mistakes.",
+    "options": ["生气的", "平静的", "温和的", "愉快的"]
+  },
+  {
+    "word": "bright",
+    "phonetic": "braɪt",
+    "sentence": "The bright stars shine in the night sky.",
+    "options": ["明亮的", "昏暗的", "暗淡的", "阴沉的"]
+  },
+  {
+    "word": "calm",
+    "phonetic": "kɑːm",
+    "sentence": "Stay calm during the emergency drill.",
+    "options": ["冷静的", "慌张的", "激动的", "焦虑的"]
+  },
+  {
+    "word": "dark",
+    "phonetic": "dɑːk",
+    "sentence": "It gets dark early in winter.",
+    "options": ["黑暗的", "明亮的", "光明的", "灿烂的"]
+  },
+  {
+    "word": "empty",
+    "phonetic": "ˈempti",
+    "sentence": "The bottle is empty, please refill it.",
+    "options": ["空的", "满的", "充实的", "饱满的"]
+  },
+  {
+    "word": "fast",
+    "phonetic": "fɑːst",
+    "sentence": "The fast runner won the race easily.",
+    "options": ["快速的", "缓慢的", "迟缓的", "拖拉的"]
+  },
+  {
+    "word": "glad",
+    "phonetic": "ɡlæd",
+    "sentence": "I am glad to see you again.",
+    "options": ["高兴的", "遗憾的", "失望的", "悲伤的"]
+  },
+  {
+    "word": "heavy",
+    "phonetic": "ˈhevi",
+    "sentence": "This box is too heavy for me to lift.",
+    "options": ["重的", "轻的", "轻盈的", "轻巧的"]
+  },
+  {
+    "word": "idle",
+    "phonetic": "ˈaɪdl",
+    "sentence": "Don't sit idle, help with the chores.",
+    "options": ["闲散的", "忙碌的", "勤劳的", "积极的"]
+  },
+  {
+    "word": "just",
+    "phonetic": "dʒʌst",
+    "sentence": "It is just to treat everyone equally.",
+    "options": ["公正的", "偏颇的", "不公的", "歧视的"]
+  },
+  {
+    "word": "large",
+    "phonetic": "lɑːdʒ",
+    "sentence": "Elephants are large animals.",
+    "options": ["大的", "小的", "微小的", "袖珍的"]
+  },
+  {
+    "word": "mad",
+    "phonetic": "mæd",
+    "sentence": "He was mad when someone broke his toy.",
+    "options": ["愤怒的", "快乐的", "平静的", "满足的"]
+  },
+  {
+    "word": "narrow",
+    "phonetic": "ˈnærəʊ",
+    "sentence": "The narrow path leads through the forest.",
+    "options": ["狭窄的", "宽阔的", "宽敞的", "辽阔的"]
+  },
+  {
+    "word": "open",
+    "phonetic": "ˈəʊpən",
+    "sentence": "Please keep the window open for fresh air.",
+    "options": ["开着的", "关闭的", "封闭的", "锁住的"]
+  },
+  {
+    "word": "plain",
+    "phonetic": "pleɪn",
+    "sentence": "She wore a plain white dress to the party.",
+    "options": ["朴素的", "华丽的", "花哨的", "鲜艳的"]
+  },
+  {
+    "word": "round",
+    "phonetic": "raʊnd",
+    "sentence": "The ball is round and bounces well.",
+    "options": ["圆的", "方的", "扁的", "尖的"]
+  },
+  {
+    "word": "sharp",
+    "phonetic": "ʃɑːp",
+    "sentence": "Be careful with sharp knives in the kitchen.",
+    "options": ["锋利的", "钝的", "圆滑的", "平缓的"]
+  },
+  {
+    "word": "tight",
+    "phonetic": "taɪt",
+    "sentence": "These shoes are too tight for my feet.",
+    "options": ["紧的", "松的", "宽松的", "宽大的"]
+  },
+  {
+    "word": "upset",
+    "phonetic": "ʌpˈset",
+    "sentence": "She was upset when she lost her favorite book.",
+    "options": ["难过的", "开心的", "兴奋的", "满足的"]
+  },
+  {
+    "word": "vain",
+    "phonetic": "veɪn",
+    "sentence": "He is vain and always looks in the mirror.",
+    "options": ["虚荣的", "谦虚的", "朴实的", "低调的"]
+  },
+  {
+    "word": "wide",
+    "phonetic": "waɪd",
+    "sentence": "The river is wide and deep here.",
+    "options": ["宽的", "窄的", "细小的", "狭长的"]
+  },
+  {
+    "word": "wild",
+    "phonetic": "waɪld",
+    "sentence": "Wild animals live in forests and mountains.",
+    "options": ["野生的", "驯养的", "家养的", "温顺的"]
+  },
+  {
+    "word": "zero",
+    "phonetic": "ˈzɪərəʊ",
+    "sentence": "The temperature dropped to zero degrees.",
+    "options": ["零的", "满的", "多的", "丰富的"]
+  },
+  {
+    "word": "able",
+    "phonetic": "ˈeɪbl",
+    "sentence": "She is able to swim across the pool.",
+    "options": ["能够的", "不能的", "无能的", "失败的"]
+  },
+  {
+    "word": "bad",
+    "phonetic": "bæd",
+    "sentence": "Smoking is bad for your health.",
+    "options": ["坏的", "好的", "有益的", "健康的"]
+  },
+  {
+    "word": "cold",
+    "phonetic": "kəʊld",
+    "sentence": "Wear a coat when it is cold outside.",
+    "options": ["冷的", "热的", "温暖的", "炎热的"]
+  },
+  {
+    "word": "dear",
+    "phonetic": "dɪə",
+    "sentence": "Family members are dear to us.",
+    "options": ["珍贵的", "廉价的", "便宜的", "普通的"]
+  },
+  {
+    "word": "easy",
+    "phonetic": "ˈiːzi",
+    "sentence": "This puzzle is easy to complete.",
+    "options": ["容易的", "困难的", "复杂的", "艰难的"]
+  },
+  {
+    "word": "fair",
+    "phonetic": "feə",
+    "sentence": "The teacher is fair to all students.",
+    "options": ["公平的", "偏心的", "不公的", "歧视的"]
+  },
+  {
+    "word": "good",
+    "phonetic": "ɡʊd",
+    "sentence": "Reading books is good for learning.",
+    "options": ["好的", "坏的", "差的", "劣质的"]
+  },
+  {
+    "word": "hard",
+    "phonetic": "hɑːd",
+    "sentence": "Studying hard helps you succeed.",
+    "options": ["努力的", "懒惰的", "轻松的", "随意的"]
+  },
+  {
+    "word": "ill",
+    "phonetic": "ɪl",
+    "sentence": "Stay home if you feel ill.",
+    "options": ["生病的", "健康的", "强壮的", "活力的"]
+  },
+  {
+    "word": "late",
+    "phonetic": "leɪt",
+    "sentence": "Don't be late for school tomorrow.",
+    "options": ["迟到的", "准时的", "早到的", "提前的"]
+  },
+  {
+    "word": "mean",
+    "phonetic": "miːn",
+    "sentence": "Don't be mean to your classmates.",
+    "options": ["刻薄的", "友善的", "和蔼的", "亲切的"]
+  },
+  {
+    "word": "new",
+    "phonetic": "njuː",
+    "sentence": "I bought a new backpack for school.",
+    "options": ["新的", "旧的", "破旧的", "陈年的"]
+  },
+  {
+    "word": "old",
+    "phonetic": "əʊld",
+    "sentence": "My grandfather is very old but healthy.",
+    "options": ["老的", "年轻的", "新生的", "幼小的"]
+  },
+  {
+    "word": "poor",
+    "phonetic": "pɔː",
+    "sentence": "Some families are poor and need help.",
+    "options": ["贫穷的", "富有的", "富裕的", "丰裕的"]
+  },
+  {
+    "word": "real",
+    "phonetic": "rɪəl",
+    "sentence": "Is this a real diamond or fake?",
+    "options": ["真实的", "虚假的", "伪造的", "仿制的"]
+  },
+  {
+    "word": "sad",
+    "phonetic": "sæd",
+    "sentence": "The sad movie made everyone cry.",
+    "options": ["悲伤的", "快乐的", "欢乐的", "愉快的"]
+  }
+  ]

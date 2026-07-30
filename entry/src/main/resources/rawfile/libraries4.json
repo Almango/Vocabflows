@@ -1,0 +1,230 @@
+[
+  {
+    "word": "adequate",
+    "phonetic": "ˈædɪkwət",
+    "sentence": "The school provides adequate resources for students' research.",
+    "options": ["充足的", "匮乏的", "昂贵的", "简易的"]
+  },
+  {
+    "word": "perspective",
+    "phonetic": "pəˈspektɪv",
+    "sentence": "Reading foreign books helps us form a new perspective of the world.",
+    "options": ["观点视角", "记忆印象", "计划方案", "规则制度"]
+  },
+  {
+    "word": "demonstrate",
+    "phonetic": "ˈdemənstreɪt",
+    "sentence": "The experiment can demonstrate how temperature affects chemical reactions.",
+    "options": ["证明展示", "怀疑质疑", "掩盖隐藏", "模仿复刻"]
+  },
+  {
+    "word": "substantial",
+    "phonetic": "səbˈstænʃl",
+    "sentence": "There has been a substantial improvement in public transport this decade.",
+    "options": ["大量实质的", "微小轻微的", "短暂临时的", "虚假空泛的"]
+  },
+  {
+    "word": "facilitate",
+    "phonetic": "fəˈsɪlɪteɪt",
+    "sentence": "Online meeting software facilitates communication between overseas teams.",
+    "options": ["促进便于", "阻碍妨碍", "中断终止", "限制约束"]
+  },
+  {
+    "word": "ambiguous",
+    "phonetic": "æmˈbɪɡjuəs",
+    "sentence": "The contract contains ambiguous terms that may cause disputes later.",
+    "options": ["模棱两可的", "清晰明确的", "简短精炼的", "详细完整的"]
+  },
+  {
+    "word": "consequence",
+    "phonetic": "ˈkɒnsɪkwəns",
+    "sentence": "Overusing fossil fuels will bring serious consequences to the environment.",
+    "options": ["后果结果", "起因缘由", "过程经过", "目标目的"]
+  },
+  {
+    "word": "predominant",
+    "phonetic": "prɪˈdɒmɪnənt",
+    "sentence": "Agriculture remains the predominant industry in many rural areas.",
+    "options": ["占主导的", "次要附属的", "新兴崛起的", "衰败没落的"]
+  },
+  {
+    "word": "mitigate",
+    "phonetic": "ˈmɪtɪɡeɪt",
+    "sentence": "Planting trees can mitigate the damage caused by sandstorms.",
+    "options": ["减轻缓和", "加剧恶化", "完全消除", "忽视放任"]
+  },
+  {
+    "word": "fundamental",
+    "phonetic": "ˌfʌndəˈmentl",
+    "sentence": "Honesty is a fundamental quality for social interaction.",
+    "options": ["基础根本的", "表面浅层的", "附加额外的", "无关紧要的"]
+  },
+  {
+    "word": "domestic",
+    "phonetic": "dəˈmestɪk",
+    "sentence": "The government introduced new policies to boost domestic consumption.",
+    "options": ["国内的家庭的", "国际的海外的", "工业的产业的", "农业的田园的"]
+  },
+  {
+    "word": "comprehensive",
+    "phonetic": "ˌkɒmprɪˈhensɪv",
+    "sentence": "This report offers a comprehensive analysis of urban youth employment.",
+    "options": ["全面综合的", "片面单一的", "浅显易懂的", "晦涩难懂的"]
+  },
+  {
+    "word": "infrastructure",
+    "phonetic": "ˈɪnfrəstrʌktʃə(r)",
+    "sentence": "Many developing countries invest heavily in road and power infrastructure.",
+    "options": ["基础设施", "金融资本", "人力资源", "文化产业"]
+  },
+  {
+    "word": "inhibit",
+    "phonetic": "ɪnˈhɪbɪt",
+    "sentence": "Excessive pressure may inhibit children's creativity and imagination.",
+    "options": ["抑制阻碍", "激发促进", "重塑改变", "维持保持"]
+  },
+  {
+    "word": "tangible",
+    "phonetic": "ˈtændʒəbl",
+    "sentence": "The policy has brought tangible benefits to low-income families.",
+    "options": ["切实可见的", "抽象无形的", "未来预期的", "短暂临时的"]
+  },
+  {
+    "word": "evident",
+    "phonetic": "ˈevɪdənt",
+    "sentence": "It is evident that people pay more attention to healthy lifestyles nowadays.",
+    "options": ["明显显而易见的", "模糊不清的", "难以证实的", "毫无依据的"]
+  },
+  {
+    "word": "implement",
+    "phonetic": "ˈɪmplɪmənt",
+    "sentence": "Schools need enough staff to implement the new education plan smoothly.",
+    "options": ["实施执行", "构思策划", "推翻废除", "搁置延期"]
+  },
+  {
+    "word": "volatile",
+    "phonetic": "ˈvɒlətaɪl",
+    "sentence": "The global oil market remains volatile due to international conflicts.",
+    "options": ["波动不稳定的", "稳定平稳的", "缓慢增长的", "持续下跌的"]
+  },
+  {
+    "word": "negligible",
+    "phonetic": "ˈneɡlɪdʒəbl",
+    "sentence": "The error in the survey data is negligible and will not affect the final result.",
+    "options": ["微不足道的", "至关重要的", "无法修正的", "广泛普遍的"]
+  },
+  {
+    "word": "sustain",
+    "phonetic": "səˈsteɪn",
+    "sentence": "We must develop green energy to sustain long-term economic growth.",
+    "options": ["维持支撑", "中断停止", "削弱降低", "取代替换"]
+  },
+  {
+    "word": "acquire",
+    "phonetic": "əˈkwaɪə(r)",
+    "sentence": "People acquire new skills through continuous practice.",
+    "options": ["获得习得", "丢弃抛弃", "模仿效仿", "忽略忽视"]
+  },
+  {
+    "word": "authority",
+    "phonetic": "ɔːˈθɒrəti",
+    "sentence": "Local authority makes rules to protect public parks.",
+    "options": ["官方当局", "平民百姓", "商贩商户", "游客旅客"]
+  },
+  {
+    "word": "barrier",
+    "phonetic": "ˈbæriə(r)",
+    "sentence": "Language is a big barrier for overseas students.",
+    "options": ["障碍壁垒", "桥梁纽带", "工具手段", "机会机遇"]
+  },
+  {
+    "word": "circulate",
+    "phonetic": "ˈsɜːkjəleɪt",
+    "sentence": "The news started to circulate around the whole city quickly.",
+    "options": ["传播流通", "封锁封存", "删除清除", "改写修改"]
+  },
+  {
+    "word": "constraint",
+    "phonetic": "kənˈstreɪnt",
+    "sentence": "Time constraint stops us from finishing all research.",
+    "options": ["限制约束", "助力支撑", "目标追求", "资源物资"]
+  },
+  {
+    "word": "decline",
+    "phonetic": "dɪˈklaɪn",
+    "sentence": "The number of wild birds continues to decline each year.",
+    "options": ["下降减少", "上升增长", "稳定持平", "反复波动"]
+  },
+  {
+    "word": "distinguish",
+    "phonetic": "dɪˈstɪŋɡwɪʃ",
+    "sentence": "It is hard to distinguish these two similar materials.",
+    "options": ["区分辨别", "混合融合", "复制复刻", "对比对照"]
+  },
+  {
+    "word": "efficient",
+    "phonetic": "ɪˈfɪʃnt",
+    "sentence": "New machines are more efficient and save lots of time.",
+    "options": ["高效的", "低效的", "昂贵的", "简易的"]
+  },
+  {
+    "word": "eliminate",
+    "phonetic": "ɪˈlɪmɪneɪt",
+    "sentence": "We should eliminate bad habits in daily life.",
+    "options": ["消除根除", "保留维持", "效仿模仿", "放大加剧"]
+  },
+  {
+    "word": "flexible",
+    "phonetic": "ˈfleksəbl",
+    "sentence": "Flexible working hours suit many office workers.",
+    "options": ["灵活的", "死板的", "短暂的", "长久的"]
+  },
+  {
+    "word": "generate",
+    "phonetic": "ˈdʒenəreɪt",
+    "sentence": "Solar panels generate clean energy for families.",
+    "options": ["产生生成", "消耗耗费", "储存存放", "转换转化"]
+  },
+  {
+    "word": "hinder",
+    "phonetic": "ˈhɪndə(r)",
+    "sentence": "Lack of sleep will hinder your study progress.",
+    "options": ["阻碍妨碍", "推动促进", "平衡调和", "稳定稳住"]
+  },
+  {
+    "word": "illustrate",
+    "phonetic": "ˈɪləstreɪt",
+    "sentence": "Charts illustrate the change of population clearly.",
+    "options": ["说明阐释", "隐瞒掩盖", "质疑怀疑", "否定驳斥"]
+  },
+  {
+    "word": "legislation",
+    "phonetic": "ˌledʒɪsˈleɪʃn",
+    "sentence": "New legislation protects workers' basic rights.",
+    "options": ["法律法规", "宣传标语", "民间习俗", "行业规范"]
+  },
+  {
+    "word": "minor",
+    "phonetic": "ˈmaɪnə(r)",
+    "sentence": "These are just minor problems that are easy to solve.",
+    "options": ["微小次要的", "重大关键的", "长期持续的", "临时短暂的"]
+  },
+  {
+    "word": "obvious",
+    "phonetic": "ˈɒbviəs",
+    "sentence": "It is obvious that exercise improves people’s health.",
+    "options": ["明显的", "隐晦的", "虚假的", "模糊的"]
+  },
+  {
+    "word": "priority",
+    "phonetic": "praɪˈɒrəti",
+    "sentence": "Safety should be the top priority in every school.",
+    "options": ["优先事项", "次要琐事", "额外负担", "长远目标"]
+  },
+  {
+    "word": "restrict",
+    "phonetic": "rɪˈstrɪkt",
+    "sentence": "Some schools restrict students' use of mobile phones.",
+    "options": ["限制管控", "放任允许", "鼓励提倡", "引导疏导"]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "src": [
+    "pages/Index",
+    "view/Login",
+    "view/Home",
+    "view/Mine",
+    "view/MyRecord"
+  ]
+}
