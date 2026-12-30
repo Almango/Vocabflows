@@ -29,9 +29,9 @@ struct Circles {
   build() {
     Column() {
       Refresh({refreshing:$$this.Refreshing,builder:this.RefreshBuilder}){
-      List() {
-        ListItemGroup({ space: 12 }) {
-          ForEach(this.All, (item: GetAllData, index) => {
+      List({ space: 12 }) {
+        Repeat<GetAllData>(this.All)
+          .each((row: RepeatItem<GetAllData>) => {
             ListItem() {
               Column({ space: 4 }) {
                 Row() {
@@ -39,14 +39,14 @@ struct Circles {
 
 
                 Row() {
-                  Text(`${item.post_text}`).fontSize(16)
+                  Text(`${row.item.post_text}`).fontSize(16)
                 }.width('100%').justifyContent(FlexAlign.Start)
 
 
                 Row({ space: 34 }) {
                   Column({ space: 4 }) {
                     Text('耗时').fontSize(16).opacity(0.4)
-                    Text(`${msToSecond(item.time_used).toString()}s`)
+                    Text(`${msToSecond(row.item.time_used).toString()}s`)
                       .fontSize(20)
                       .fontColor('#ff89b2ff')
                       .opacity(0.8)
@@ -55,7 +55,7 @@ struct Circles {
 
                   Column({ space: 4 }) {
                     Text('题数').fontSize(16).opacity(0.4)
-                    Text(item.answered_count.toString())
+                    Text(row.item.answered_count.toString())
                       .fontSize(20)
                       .fontColor('#ff89b2ff')
                       .opacity(0.8)
@@ -64,7 +64,7 @@ struct Circles {
 
                   Column({ space: 4 }) {
                     Text('准确率').fontSize(16).opacity(0.4)
-                    Text(`${getAccuracy(item.answered_count, item.right_count).toString()}%`)
+                    Text(`${getAccuracy(row.item.answered_count, row.item.right_count).toString()}%`)
                       .fontSize(20)
                       .fontColor('#ff89b2ff')
                       .opacity(0.8)
@@ -72,27 +72,27 @@ struct Circles {
                   }.alignItems(HorizontalAlign.Start)
 
                   Column({ space: 4 }) {
-                    Text(getRank(item.answered_count, item.right_count, item.time_used))
+                    Text(getRank(row.item.answered_count, row.item.right_count, row.item.time_used))
                       .fontSize(50)
                       .fontWeight(FontWeight.Bold)
                       .offset({ bottom: 5 })
-                      .fontColor(getRankColor(getRank(item.answered_count, item.right_count, item.time_used)))
+                      .fontColor(getRankColor(getRank(row.item.answered_count, row.item.right_count, row.item.time_used)))
                   }.alignItems(HorizontalAlign.Start).position({ bottom: 0, right: 12 })
                 }.width('100%').layoutWeight(1)
 
                 Row() {
                   Row({space:14}){
-                    Text(`ID: ${item.nickname}`).fontSize(14).opacity(0.4)
+                    Text(`ID: ${row.item.nickname}`).fontSize(14).opacity(0.4)
                     Text('2026/07/28/15:32').fontSize(14).opacity(0.4)
                   }
 
                   Row({ space: 5 }) {
                     Image($r('app.media.zan')).width(16)
 
-                    Text(item.like_count.toString()).fontSize(16)
+                    Text(row.item.like_count.toString()).fontSize(16)
                   }.onClick(() => {
-                    console.log(JSON.stringify(item))
-                    const data = OperateZan(item.id)
+                    console.log(JSON.stringify(row.item))
+                    const data = OperateZan(row.item.id)
                     this.Refresh()
                   })
                 }.width('100%').justifyContent(FlexAlign.SpaceBetween).alignItems(VerticalAlign.Bottom)
@@ -109,7 +109,8 @@ struct Circles {
               })
             }
           })
-        }
+          .key((item: GetAllData): string => item.id.toString())
+          .virtualScroll()
       }
       }.margin({top:4}).layoutWeight(1).onRefreshing(()=>{
         setTimeout(()=>{
